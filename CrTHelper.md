@@ -1,3 +1,4 @@
+# CrTHelper
 ## EntityLivingBase Expansion
 **Import**:
 ```ZenScript
@@ -14,22 +15,22 @@ player.baubles // returns the container as mods.baubles.IContainer
 ```ZenScript
 import mods.baubles.IContainer;
 ```
-| **Method**                                     | **Description**                                                                           |
-|------------------------------------------------|-------------------------------------------------------------------------------------------|
-| IItemStack getStack(int slot)                  | returns the IItemStack at the given slot                                                  |
-| void setStack(int slot, IItemStack stack)      | sets the IItemStack at the given index                                                    |                                                                         |                                                                                                                                                                        |
-| String asString()                              | returns `baubles`                                                                         |
-| int getContainerSize()                         | returns the container size as int                                                         |
-| Iterable<IItemStack> iterator()                | you can use a for-loop on the container to iterate over its IItemStacks.                  |
-| int indexOf(IItemStack crtStack, int start)    | gets the index of the stack in the baubles. returns -1 if not exists.                     |
-| void modifySlot(String typeName, int modifier) | modify slots of this type, base on current slots                                          |
-| void configSlot(String typeName, int modifier) | edit config if this type is among basic types or json if not. this type must be existing. |
-| String getTypeInSlot(int slot)                 | returns the name of this slot's type                                                      |
+| **Method**                                | **Return**             | **Description**                                                                           |
+|-------------------------------------------|------------------------|-------------------------------------------------------------------------------------------|
+| getStack(int slot)                        | IItemStack             | returns the IItemStack at the given slot                                                  |
+| setStack(int slot, IItemStack stack)      | void                   | sets the IItemStack at the given index                                                    |                                                                         |                                                                                                                                                                        |
+| asString()                                | String                 | returns `baubles`                                                                         |
+| getContainerSize()                        | int                    | returns the container size as int                                                         |
+| iterator()                                | Iterable\<IItemStack\> | you can use a for-loop on the container to iterate over its IItemStacks.                  |
+| indexOf(IItemStack crtStack, int start)   | int                    | gets the index of the stack in the baubles. returns -1 if not exists.                     |
+| modifySlot(String typeName, int modifier) | void                   | modify slots of this type, base on current slots                                          |
+| configSlot(String typeName, int modifier) | void                   | edit config if this type is among basic types or json if not. this type must be existing. |
+| getTypeInSlot(int slot)                   | String                 | returns the name of this slot's type                                                      |
 
 
-| **Getter**         | **Description**                   |
-|--------------------|-----------------------------------|
-| int containerSize  | returns the container size as int |
+| **Getter**    | **Return** | **Description**                   |
+|---------------|------------|-----------------------------------|
+| containerSize | int        | returns the container size as int |
 
 ## Event
 
