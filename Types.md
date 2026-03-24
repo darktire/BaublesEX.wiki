@@ -1,4 +1,5 @@
 ## Description
+- this json is used to define types
 - your types_json files should be located in `your_minecraft_folder/config/baubles/*`
 - edit the cfg option `typesjson` to set the files you want to load in your game
 

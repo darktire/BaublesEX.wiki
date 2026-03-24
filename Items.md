@@ -1,4 +1,5 @@
 ## Description
+- this json is used to customize items, about how they will perform as baubles
 - your items_json files should be located in `your_minecraft_folder/config/baubles/*`
 - edit the cfg option `itemsjson` to set the files you want to load in your game
 
@@ -22,8 +23,26 @@
         }
     ],
     "addition": [
-        "remove",
-        "api#xxx"
+        "remove"
+    ],
+    "render": [
+      {
+        "from": "armor",
+        "path": "minecraft:diamond_helmet"
+      },
+      {
+        "from": "native",
+        "path": "minecraft:pumpkin#inventory",
+        "pos": "head"
+      },
+      {
+        "from": "load",
+        "path": "test:test#inventory",
+        "pos": "head"
+      }
+    ],
+    "enchantments": [
+      "modid:enchantment"
     ]
   }
 }
@@ -66,3 +85,15 @@ Make an item not a bauble:
   }
 }
 ```
+
+## Render
+
+- you can create a customized model for your baubles with this function
+- `armor` means model and texture from an existing armor
+- `native` means an item existing. you can load its inventory model or its variant model by `modid:item#{$variant}`
+- `load` means a model from a json. if you set the path to `test:test#inventory`, you should put the json in `assets/test/models/item/test.json` and make sure this folder or zip has been loaded
+
+## Enchantment
+
+- the baubles are by default supported for enchantment types of `wearable` and `all`
+- if you added `enchantments` in the item_block, the baubles in the content will be adjusted to support these enchantments
